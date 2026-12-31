@@ -34,13 +34,29 @@
 //}
 //add(20, 6);
 
-const add = (a, b) => a + b
+//const add = (a, b) => a + b
 
-console.log(add(2, 1));
+//console.log(add(2, 1));
 
+//Arrays
+//let arr = new Array()
+let arr = [6, 16, 25, 5, 13,]
+//console.log(arr);
 
+//for(let i = 0; i < arr.length; i++) {
+  //  console.log(arr[i]);
+//}
 
+//HOF
+//arr.forEach((v, i, a) => {
+  //  console.log(v, i , a);
+//})
 
+//let newArr = arr.map(val => val)
+//let newArr = arr.filter(val => val % 2 === 0)
+//console.log(newArr); 
 
-
+let arr1 = [100, 200]
+let newArr = [...arr, 230, ...arr1]
+console.log(newArr);
 
